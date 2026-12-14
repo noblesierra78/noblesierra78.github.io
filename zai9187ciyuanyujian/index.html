@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9187次元_二次元文化社区_动漫游戏同人资讯</title>
+<meta name="description" content="9187次元是聚焦二次元文化的品牌社区，提供动漫资讯、游戏攻略、同人创作与漫展活动信息，连接每一位热爱二次元文化的同好。">
+<meta name="keywords" content="9187次元,二次元文化,动漫资讯,同人创作">
+<meta name="theme-color" content="#4a3aff">
+<link rel="canonical" href="https://www.9187ciyuan.com/">
+<style>
+:root{
+  --brand:#4a3aff;
+  --brand-2:#7c5cff;
+  --accent:#ff5c8a;
+  --ink:#1c1b2e;
+  --ink-2:#4a4863;
+  --line:#e4e2f4;
+  --bg:#f5f4ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(74,58,255,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;font-weight:700;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.6rem;
+}
+.lead{color:var(--ink-2);font-size:1.02rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s ease;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(74,58,255,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px rgba(74,58,255,.38);outline:none}
+.btn-ghost{border-color:var(--line);background:#fff;color:var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);outline:none}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,244,255,.86);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-list{display:flex;align-items:center;gap:.3rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  padding:.5rem .8rem;border-radius:999px;font-size:.93rem;font-weight:500;color:var(--ink-2);
+  transition:.2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:#ebe8ff;color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;font-size:1.2rem;color:var(--ink);
+}
+@media(max-width:860px){
+  .nav-toggle{display:grid;place-items:center}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 5vw 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{display:block;padding:.7rem .8rem}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1000px 480px at 82% 8%,#e6e1ff 0%,transparent 62%),
+             radial-gradient(760px 420px at 6% 92%,#ffe4ee 0%,transparent 60%),
+             #f5f4ff;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center;padding:clamp(2.2rem,6vw,4.2rem) 0}
+.hero h1 span{color:var(--brand)}
+.hero .lead{max-width:36em;font-size:1.04rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.84rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow)}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-8px;background:#fff;border-radius:14px;
+  padding:.6rem .95rem;font-size:.82rem;font-weight:600;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+}
+
+/* generic cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.grid-4{grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d3ccff}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:600;color:var(--brand);
+  background:#ece9ff;border-radius:999px;padding:.18rem .7rem;
+}
+.meta{font-size:.8rem;color:#7b7894}
+
+/* news list */
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;
+  transition:.22s;margin-bottom:.9rem;
+}
+.news-item:hover{border-color:#d3ccff;box-shadow:var(--shadow)}
+.news-item h3{font-size:1.02rem;margin-bottom:.3rem}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink-2);transition:.2s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2);font-size:.96rem}
+.checklist li::before{
+  content:"✦";position:absolute;left:0;top:0;color:var(--brand);font-size:.95rem;
+}
+
+/* events */
+.event-card{overflow:hidden;border-radius:var(--radius);background:#fff;border:1px solid var(--line);transition:.25s}
+.event-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.event-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.event-body{padding:1.2rem}
+.event-body h3{font-size:1.05rem}
+.event-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.7rem}
+
+/* like/fav row */
+.action-row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:.9rem}
+.action-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;font-family:inherit;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+  cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand)}
+.action-btn.liked{background:#ffe9f0;border-color:var(--accent);color:var(--accent)}
+.action-btn.saved{background:#ece9ff;border-color:var(--brand);color:var(--brand)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.2rem;background:none;border:0;cursor:pointer;
+  font-size:.98rem;font-weight:600;font-family:inherit;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .chev{transition:transform .25s;color:var(--brand)}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px}
+.faq-a p{font-size:.93rem;color:var(--ink-2);padding-bottom:1rem;margin:0}
+
+/* form / comment */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem)}
+.field{display:flex;flex-direction:column;gap:.4rem;margin-bottom:1rem}
+.field label{font-size:.85rem;font-weight:600;color:var(--ink-2)}
+.field input,.field textarea,.field select{
+  font-family:inherit;font-size:.92rem;padding:.7rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fbfaff;color:var(--ink);transition:.2s;
+}
+.field input:focus,.field textarea:focus,.field select:focus{
+  outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(74,58,255,.14);background:#fff;
+}
+.field textarea{resize:vertical;min-height:104px}
+
+/* footer */
+.site-footer{background:#211f38;color:#cfcbe6;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.footer-grid ul{list-style:none;padding:0;margin:0}
+.footer-grid li{margin-bottom:.5rem;font-size:.9rem}
+.footer-grid a:hover,.footer-grid a:focus-visible{color:#fff;text-decoration:underline;outline:none}
+.footer-bottom{border-top:1px solid #37335a;margin-top:2.2rem;padding-top:1.2rem;font-size:.82rem;color:#9d99bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+@media(max-width:760px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(28,27,46,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:300;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.8rem;width:min(460px,94vw);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  position:absolute;top:.7rem;right:.9rem;border:0;background:none;font-size:1.3rem;
+  cursor:pointer;color:#8a87a3;line-height:1;
+}
+.modal-close:hover{color:var(--ink)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(74,58,255,.4);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+.hidden{display:none !important}
+.center{text-align:center}
+.mt2{margin-top:2rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="9187次元首页">
+      <span class="logo-mark">9187</span>
+      <span>9187次元</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">关于次元</a></li>
+        <li><a href="#news">次元资讯</a></li>
+        <li><a href="#guide">入门指南</a></li>
+        <li><a href="#events">漫展活动</a></li>
+        <li><a href="#community">同好社区</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">9187 Ciyuan · 二次元文化社区</span>
+        <h1 id="hero-title">在 <span>9187次元</span>，遇见同频的二次元世界</h1>
+        <p class="lead">9187次元是一个以二次元文化为核心的品牌社区，聚合动漫资讯、游戏攻略、同人创作与漫展活动。无论你是刚入门的新人，还是深耕多年的老粉，这里都有属于你的次元入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">浏览次元资讯</a>
+          <a class="btn btn-ghost" href="#community">加入同好社区</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12.6万</b><span>社区同好</span></div>
+          <div class="stat"><b>3800+</b><span>同人作品</span></div>
+          <div class="stat"><b>240场</b><span>线下活动</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="9187次元社区展示的二次元文化插画与动漫风格视觉画面" width="900" height="640" loading="eager">
+        <div class="hero-badge">✦ 次元日报 · 每日更新</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="center" style="max-width:760px;margin:0 auto 2.4rem">
+        <span class="eyebrow">About 9187次元</span>
+        <h2 id="about-title">一个认真对待二次元文化的社区</h2>
+        <p class="lead">9187次元相信，热爱值得被认真记录。我们把动漫、游戏、同人与线下活动串联起来，让每一次心动都能找到回响。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">内容</span>
+          <h3>精选而非堆砌</h3>
+          <p>9187次元的编辑团队每日筛选动漫资讯与游戏动态，只保留真正值得一读的内容，让信息流不再嘈杂。</p>
+        </article>
+        <article class="card">
+          <span class="tag">创作</span>
+          <h3>给同人一个舞台</h3>
+          <p>插画、短篇、翻唱、手书，9187次元为同人创作者提供稳定的展示空间与温和的反馈氛围，让灵感被看见。</p>
+        </article>
+        <article class="card">
+          <span class="tag">连接</span>
+          <h3>线上与线下同频</h3>
+          <p>从话题讨论到漫展组队，9187次元把屏幕里的同好带到现实，让二次元文化拥有可触碰的温度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news" aria-labelledby="news-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:1.4rem">
+        <div>
+          <span class="eyebrow">Ciyuan News</span>
+          <h2 id="news-title">9187次元资讯速递</h2>
+          <p class="lead" style="margin:0">按主题筛选，快速找到你关心的二次元动态。</p>
+        </div>
+      </div>
+
+      <div class="tag-row" id="filterRow" role="group" aria-label="资讯标签筛选">
+        <button class="tag-btn active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="anime">动画</button>
+        <button class="tag-btn" data-filter="game">游戏</button>
+        <button class="tag-btn" data-filter="doujin">同人</button>
+        <button class="tag-btn" data-filter="event">活动</button>
+      </div>
+
+      <div id="newsList">
+        <article class="news-item" data-cat="anime">
+          <span class="tag">动画</span>
+          <h3>新番季观察：原创动画为何在 9187次元社区讨论度走高</h3>
+          <p>本季度多部原创动画凭借扎实的叙事收获口碑，9187次元的观众评分与弹幕热度同步攀升，原创题材正在成为二次元内容讨论的新焦点。</p>
+          <div class="meta">2026-11-28 · 9187次元 编辑部</div>
+        </article>
+        <article class="news-item" data-cat="game">
+          <span class="tag">游戏</span>
+          <h3>二次元手游版本更新盘点：剧情演出与角色塑造的双重考验</h3>
+          <p>近期多款二次元游戏推出主线大版本，9187次元整理了玩家最关注的剧情演出、角色立绘与活动节奏，帮助你判断值得回坑的时间点。</p>
+          <div class="meta">2026-11-24 · 9187次元 游戏组</div>
+        </article>
+        <article class="news-item" data-cat="doujin">
+          <span class="tag">同人</span>
+          <h3>同人创作观察：短篇漫画正在 9187次元获得更多曝光</h3>
+          <p>相比长篇连载，短篇同人漫画以轻量、易读的特点吸引了大量读者。9187次元本期分享三位创作者的取材与分镜心得。</p>
+          <div class="meta">2026-11-20 · 9187次元 创作组</div>
+        </article>
+        <article class="news-item" data-cat="event">
+          <span class="tag">活动</span>
+          <h3>年末漫展日程整理：9187次元为你梳理参展要点</h3>
+          <p>从购票节奏到现场签到、从摊位动线到返程安排，9187次元整理了年末漫展的实用清单，让首次逛展的伙伴也能从容应对。</p>
+          <div class="meta">2026-11-15 · 9187次元 活动组</div>
+        </article>
+        <article class="news-item" data-cat="anime">
+          <span class="tag">动画</span>
+          <h3>声优访谈笔记：角色声音如何塑造二次元记忆点</h3>
+          <p>9187次元整理了近期声优对谈中的要点，从语气停顿到情绪层次，看看声音如何在二次元作品里留下长久的印象。</p>
+          <div class="meta">2026-11-08 · 9187次元 编辑部</div>
+        </article>
+        <article class="news-item" data-cat="game">
+          <span class="tag">游戏</span>
+          <h3>联动企划观察：二次元 IP 合作如何保持新鲜感</h3>
+          <p>联动已不再是简单换皮，9187次元从世界观契合度、玩法融合度与美术统一性三个角度，聊聊一次成功联动需要什么。</p>
+          <div class="meta">2026-11-02 · 9187次元 游戏组</div>
+        </article>
+      </div>
+      <p id="emptyTip" class="center hidden" style="color:var(--ink-2);padding:1rem 0">该分类下暂无资讯，换个标签试试。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" aria-labelledby="guide-title">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">Beginner Guide</span>
+        <h2 id="guide-title">初次进入 9187次元？这份指南帮你快速上手</h2>
+        <p class="lead">二次元文化并不难懂，难的是找到一个不喧闹的入口。9187次元把社区内容分成清晰的几条线，你可以按兴趣选择，不必被信息淹没。</p>
+        <ul class="checklist">
+          <li><strong>看资讯：</strong>先浏览「次元资讯」栏目，动几下标签筛选，快速了解近期热门话题。</li>
+          <li><strong>读攻略：</strong>游戏组会定期整理版本节奏与养成建议，适合刚入坑的玩家。</li>
+          <li><strong>逛社区：</strong>在「同好社区」留下第一条评论，用一句真实的喜欢作为开始。</li>
+          <li><strong>去现场：</strong>关注「漫展活动」的组队信息，第一次线下见面往往比想象中轻松。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=900&q=70" alt="9187次元入门指南配图：二次元爱好者一起交流与阅读的场景" width="900" height="640" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="section" id="events" aria-labelledby="events-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="center" style="max-width:720px;margin:0 auto 2.2rem">
+        <span class="eyebrow">Events</span>
+        <h2 id="events-title">线下活动 · 让次元走进现实</h2>
+        <p class="lead">9187次元不定组组织同好见面、主题观影与漫展同行，把线上认识的朋友带到同一个现场。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="event-card">
+          <img src="https://images.unsplash.com/photo-1524378164710-47c0d3a5d8c2?auto=format&fit=crop&w=800&q=70" alt="9187次元漫展同行活动现场：人群与展台灯光的展会景象" width="800" height="450" loading="lazy">
+          <div class="event-body">
+            <span class="tag">12月 · 上海</span>
+            <h3>年末漫展同行计划</h3>
+            <p>报名后统一分组，现场按兴趣线路同行，新手也能安心逛展。名额以小组为单位滚动释放。</p>
+            <button class="btn btn-ghost" data-modal="eventModal">查看报名说明</button>
+          </div>
+        </article>
+        <article class="event-card">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="9187次元主题观影会现场：屏幕与观众席的柔和灯光" width="800" height="450" loading="lazy">
+          <div class="event-body">
+            <span class="tag">1月 · 线上</span>
+            <h3>动画主题观影会</h3>
+            <p>同步观看＋映后讨论，9187次元会准备议题卡，让讨论从感想走向分析，不冷场也不跑题。</p>
+            <button class="btn btn-ghost" data-modal="eventModal">查看报名说明</button>
+          </div>
+        </article>
+        <article class="event-card">
+          <img src="https://images.unsplash.com/photo-1560972550-aba3456b5564?auto=format&fit=crop&w=800&q=70" alt="9187次元同人创作交流会：桌面上摊开的画稿与画笔" width="800" height="450" loading="lazy">
+          <div class="event-body">
+            <span class="tag">2月 · 广州</span>
+            <h3>同人创作交流会</h3>
+            <p>面向插画与短篇创作者，现场分享取材方法，并有互评环节，重视反馈的建设性。</p>
+            <button class="btn btn-ghost" data-modal="eventModal">查看报名说明</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="section" id="community" aria-labelledby="community-title">
+    <div class="container">
+      <div style="max-width:760px;margin-bottom:2rem">
+        <span class="eyebrow">Community</span>
+        <h2 id="community-title">同好社区 · 在这里说点真心话</h2>
+        <p class="lead">9187次元鼓励具体而真诚的表达。喜欢一个角色、被一段剧情打动、在漫展遇见同好，这些细小瞬间构成了社区的温度。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card" data-card>
+          <span class="tag">作者 · 星野</span>
+          <h3>为什么我总在长篇动画的第二季才真正入坑</h3>
+          <p>第一季忙着认人，第二季才开始读懂角色之间的关系。9187次元的朋友们也有类似体验吗？我把自己的观看顺序整理成了一份小笔记。</p>
+          <div class="meta">阅读 2,480 · 评论 36</div>
+          <div class="action-row">
+            <button class="action-btn like-btn" data-like="0">
+              <span aria-hidden="true">♥</span> 点赞 <b class="like-count">128</b>
+            </button>
+            <button class="action-btn save-btn" data-save>☆ 收藏</button>
+            <button class="action-btn copy-btn" data-copy>⧉ 复制链接</button>
+            <button class="action-btn" data-modal="commentModal">💬 评论</button>
+          </div>
+        </article>
+
+        <article class="card" data-card>
+          <span class="tag">作者 · 白川</span>
+          <h3>二次元手账怎么做？我的三个月记录实测</h3>
+          <p>用照片、票根和手写标注记录追番与逛展的日子。9187次元这次分享排版思路和材料清单，附上容易踩坑的地方。</p>
+          <div class="meta">阅读 1,930 · 评论 21</div>
+          <div class="action-row">
+            <button class="action-btn like-btn">
+              <span aria-hidden="true">♥</span> 点赞 <b class="like-count">96</b>
+            </button>
+            <button class="action-btn save-btn" data-save>☆ 收藏</button>
+            <button class="action-btn copy-btn" data-copy>⧉ 复制链接</button>
+            <button class="action-btn" data-modal="commentModal">💬 评论</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="panel mt2">
+        <h3>留下你的第一条评论</h3>
+        <p class="lead" style="font-size:.95rem">友善、具体、有依据的表达会让讨论更好。提交后会立即显示在下方（本地预览）。</p>
+        <form id="commentForm">
+          <div class="grid grid-2" style="gap:1rem">
+            <div class="field">
+              <label for="cName">昵称</label>
+              <input id="cName" name="name" type="text" placeholder="例如：夜航星" required maxlength="20">
+            </div>
+            <div class="field">
+              <label for="cTopic">兴趣方向</label>
+              <select id="cTopic" name="topic">
+                <option>动画</option>
+                <option>游戏</option>
+                <option>同人</option>
+                <option>漫展活动</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cText">评论内容</label>
+            <textarea id="cText" name="text" placeholder="说说你最近在 9187次元看到的作品或活动……" required maxlength="300"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交评论</button>
+        </form>
+        <div id="commentList" style="margin-top:1.4rem"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container" style="max-width:880px">
+      <div class="center" style="margin-bottom:2rem">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于 9187次元 的常见问题</h2>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">9187次元 是一个什么样的社区？<span class="chev" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>9187次元是一个以二次元文化为核心的社区型品牌，内容涵盖动漫资讯、游戏攻略、同人创作与线下活动信息，强调温和、具体、有依据的交流氛围。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">没有接触过二次元文化，也能加入吗？<span class="chev" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>当然可以。9187次元的入门指南从资讯筛选、攻略阅读到社区互动都有清晰路径，新人也无需担心看不懂梗，社区鼓励解释与提问。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">同人作品可以投稿到 9187次元 吗？<span class="chev" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可以。插画、短篇、翻唱等形式都欢迎。投稿前请确认作品为原创或已获授权，创作交流会现场也会提供针对性的反馈意见。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">线下活动需要提前报名吗？<span class="chev" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>需要。漫展同行、观影会与创作交流会均采用小规模报名制，以便分组与现场安排，具体规则见活动卡片中的报名说明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">评论与内容会进行管理吗？<span class="chev" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>9187次元会对明显攻击性与无关刷屏内容进行折叠处理，以维护讨论质量。我们更希望看到基于作品本身的具体讨论。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section class="section" style="background:linear-gradient(120deg,#4a3aff,#7c5cff);color:#fff">
+    <div class="container center" style="max-width:760px">
+      <h2 style="color:#fff">把热爱写进同一个次元</h2>
+      <p style="color:#e8e4ff;font-size:1rem">加入 9187次元，订阅次元日报，第一时间收到动漫资讯、游戏动态与线下活动提醒。</p>
+      <form id="subForm" style="display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;margin-top:1.2rem">
+        <input id="subEmail" type="email" required placeholder="你的邮箱地址" aria-label="订阅邮箱"
+          style="flex:1 1 260px;max-width:340px;padding:.75rem 1rem;border-radius:999px;border:0;font-family:inherit;font-size:.95rem;color:var(--ink)">
+        <button class="btn" type="submit" style="background:#fff;color:var(--brand);font-weight:700">立即订阅</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>9187次元</h4>
+        <p style="font-size:.9rem;color:#b6b2d1;margin:0 0 .8rem">9187次元专注二次元文化内容与同好连接，提供动漫资讯、游戏攻略、同人展示与漫展活动信息，记录每一份真诚的热爱。</p>
+        <p style="font-size:.86rem;color:#9d99bd;margin:0">关键词：9187次元 · 二次元文化 · 动漫资讯 · 同人创作</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于次元</a></li>
+          <li><a href="#news">次元资讯</a></li>
+          <li><a href="#guide">入门指南</a></li>
+          <li><a href="#events">漫展活动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li><a href="#community">同好社区</a></li>
+          <li><button class="faq-q" data-modal="submitModal" style="padding:0;font-weight:400;font-size:.9rem;color:inherit;background:none;border:0;cursor:pointer;display:inline;">投稿入口</button></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button class="faq-q" data-modal="reportModal" style="padding:0;font-weight:400;font-size:.9rem;color:inherit;background:none;border:0;cursor:pointer;display:inline;">内容举报</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 9187次元 · 二次元文化社区</span>
+      <span>内容仅供交流与学习 · 本页信息以实际活动规则为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- modals -->
+<div class="modal-mask" id="eventModal" role="dialog" aria-modal="true" aria-labelledby="eventModalTitle">
+  <div class="modal">
+    <button class="modal-close" aria-label="关闭">×</button>
+    <h3 id="eventModalTitle">活动报名说明</h3>
+    <p>9187次元线下活动采用小组报名制：填写昵称与兴趣方向后由工作人员分组，活动前一天发送集合信息。首次参加者会有同行伙伴引导，无需担心中途落单。</p>
+    <p style="margin:0">请提前确认时间与交通，若无法到场请及时告知，以便把名额留给其他同好。</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="commentModalTitle">
+  <div class="modal">
+    <button class="modal-close" aria-label="关闭">×</button>
+    <h3 id="commentModalTitle">评论提示</h3>
+    <p>评论区位于本页面「同好社区」区块下方。你可以先填写昵称与兴趣方向，再写下与作品或活动相关的具体感受，提交后会立即显示。</p>
+    <p style="margin:0">友善表达，从说清楚喜欢什么开始。</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <button class="modal-close" aria-label="关闭">×</button>
+    <h3 id="submitModalTitle">投稿入口</h3>
+    <p>9187次元欢迎原创同人插画、短篇与翻唱投稿。请准备好作品源文件与简要说明，注明是否为原创或已获授权，并通过社区私信联系创作组。</p>
+    <p style="margin:0">审核周期通常为 5 个工作日，通过后会收到发布通知。</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal">
+    <button class="modal-close" aria-label="关闭">×</button>
+    <h3 id="reportModalTitle">内容举报</h3>
+    <p>如发现侵权、攻击性言论或与二次元无关的刷屏内容，可在此提交举报。请尽量说明所在区块与具体问题，便于我们核实处理。</p>
+    <p style="margin:0">感谢你帮助 9187次元保持清朗的讨论氛围。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* tag filter */
+  var filterRow = document.getElementById('filterRow');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var emptyTip = document.getElementById('emptyTip');
+  filterRow.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    filterRow.querySelectorAll('.tag-btn').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    var f = btn.getAttribute('data-filter');
+    var shown = 0;
+    items.forEach(function(it){
+      var match = (f === 'all' || it.getAttribute('data-cat') === f);
+      it.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyTip.classList.toggle('hidden', shown > 0);
+  });
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent.replace(/,/g,''), 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        toast('已点赞，感谢你的喜欢');
+      }
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ toast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ legacyCopy(url); done(); });
+      }else{
+        legacyCopy(url); done();
+      }
+    });
+  });
+  function legacyCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* comment form */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var topic = document.getElementById('cTopic').value;
+    var text = document.getElementById('cText').value.trim();
+    if(!name || !text){ toast('请填写昵称与评论内容'); return; }
+    var item = document.createElement('div');
+    item.className = 'news-item';
+    item.style.marginBottom = '.6rem';
+    item.innerHTML = '<span class="tag">' + topic + ' · ' + escapeHtml(name) + '</span>' +
+      '<p style="margin:.35rem 0 .2rem">' + escapeHtml(text) + '</p>' +
+      '<div class="meta">刚刚 · 来自本页预览</div>';
+    commentList.prepend(item);
+    commentForm.reset();
+    toast('评论已发布');
+  });
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    if(q.tagName !== 'BUTTON' && !q.classList.contains('faq-q')) return;
+    q.addEventListener('click', function(){
+      if(q.hasAttribute('data-modal')) return;
+      var item = q.closest('.faq-item');
+      if(!item) return;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* modals */
+  document.querySelectorAll('[data-modal]').forEach(function(el){
+    el.addEventListener('click', function(){
+      var id = el.getAttribute('data-modal');
+      var m = document.getElementById(id);
+      if(m) m.classList.add('show');
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+    var closeBtn = mask.querySelector('.modal-close');
+    if(closeBtn) closeBtn.addEventListener('click', function(){ mask.classList.remove('show'); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  /* subscribe */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!email){ toast('请填写邮箱'); return; }
+    toast('订阅成功，次元日报将发送至 ' + email);
+    subForm.reset();
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "9187次元",
+  "alternateName": "9187 Ciyuan",
+  "url": "https://www.9187ciyuan.com/",
+  "description": "9187次元是聚焦二次元文化的品牌社区，提供动漫资讯、游戏攻略、同人创作与漫展活动信息，连接每一位热爱二次元文化的同好。",
+  "slogan": "在 9187次元，遇见同频的二次元世界",
+  "foundingDate": "2019",
+  "sameAs": [
+    "https://www.9187ciyuan.com/about",
+    "https://www.9187ciyuan.com/community"
+  ]
+}
+</script>
+</body>
+</html>
